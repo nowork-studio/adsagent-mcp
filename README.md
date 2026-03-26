@@ -10,7 +10,7 @@ AdsAgent is a hosted MCP server. You don't install or run anything — just conn
 
 ### 1. Connect your Google Ads account
 
-Go to **[ads-agent-black.vercel.app/connect](https://ads-agent-black.vercel.app/connect)** and sign in with Google. You'll get a personal access token.
+Go to **[adsagent.org/connect](https://adsagent.org/connect)** and sign in with Google. You'll get a personal access token.
 
 ### 2. Add the MCP server to your client
 
@@ -30,7 +30,7 @@ Add to your `claude_desktop_config.json`:
       "args": [
         "-y",
         "mcp-remote",
-        "https://ads-agent-black.vercel.app/api/mcp",
+        "https://adsagent.org/api/mcp",
         "--transport",
         "streamable-http",
         "--header",
@@ -46,13 +46,13 @@ Replace `YOUR_TOKEN` with the token from step 1. Then restart Claude Desktop.
 #### Claude Code
 
 ```bash
-claude mcp add adsagent -- npx -y mcp-remote https://ads-agent-black.vercel.app/api/mcp --transport streamable-http --header "Authorization: Bearer YOUR_TOKEN"
+claude mcp add adsagent -- npx -y mcp-remote https://adsagent.org/api/mcp --transport streamable-http --header "Authorization: Bearer YOUR_TOKEN"
 ```
 
 #### Codex CLI
 
 ```bash
-codex mcp add adsagent --url https://ads-agent-black.vercel.app/api/mcp -- --header "Authorization: Bearer YOUR_TOKEN"
+codex mcp add adsagent --url https://adsagent.org/api/mcp -- --header "Authorization: Bearer YOUR_TOKEN"
 ```
 
 ### 3. Start managing your ads

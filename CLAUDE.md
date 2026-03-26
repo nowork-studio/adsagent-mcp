@@ -9,7 +9,7 @@ A hosted MCP server that connects AI assistants (Claude, Codex, etc.) to Google 
 ## Server URL
 
 ```
-https://ads-agent-black.vercel.app/api/mcp
+https://adsagent.org/api/mcp
 ```
 
 Transport: `streamable-http`
